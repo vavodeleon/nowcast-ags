@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-02T13:00:47+00:00",
-  "issued_local": "2026-12-02 07:00",
+  "issued_utc": "2026-12-02T13:15:47+00:00",
+  "issued_local": "2026-12-02 07:15",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,8 +12,8 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 275.7,
-    "contraste": 0.8,
+    "bt_encima": 275.6,
+    "contraste": 0.9,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
     "precip_observada": 0.0,
@@ -35,8 +35,8 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.15,
-    "contraste_k": 8.2,
+    "frac": 0.183,
+    "contraste_k": 8.3,
     "de_dia": false
   },
   "frio": {
@@ -46,8 +46,8 @@
       "tmin_mediana": 8.1,
       "spread": 4.7,
       "tmin": 5.4,
-      "p": 0.309,
-      "sigma": 4.84,
+      "p": 0.308,
+      "sigma": 4.83,
       "umbral": 3.0,
       "calibrada": true,
       "noches": 16,
@@ -99,23 +99,27 @@
   "motion_bearing": null,
   "pressure": {
     "now_msl": 1019.2,
-    "now_surface": 814.5,
-    "fuente": "modelo",
+    "now_surface": 816.8,
+    "fuente": "sensor local",
     "sensor": {
-      "muestras": 1777,
-      "edad_min": 20.6,
+      "muestras": 1764,
+      "edad_min": 2.6,
       "cadencia_s": 60,
-      "horas": 29.6,
-      "factor": 1.248,
-      "amplitud_diaria": 4.39
+      "horas": 29.9,
+      "factor": 1.2478,
+      "amplitud_diaria": 4.39,
+      "ventanas": [
+        "change_1h",
+        "change_3h"
+      ]
     },
-    "change_1h": -0.3,
-    "change_3h": -1.1,
+    "change_1h": -0.2,
+    "change_3h": -1.0,
     "change_6h": -1.1,
     "change_24h": -2.9,
     "forecast_drop": 2.9,
     "forecast_drop_at": "Wed 02, 12:00",
-    "forecast_drop_in_h": 5.0,
+    "forecast_drop_in_h": 4.7,
     "level": "tranquilo",
     "trend": "bajando",
     "series": [
@@ -621,8 +625,8 @@
     "ciclo_diario": 6.3
   },
   "temperatura": {
-    "ahora": 8.8,
-    "sensacion": 7.3,
+    "ahora": 9.0,
+    "sensacion": 7.5,
     "humedad": 74,
     "maxima": 21.5,
     "minima": 8.8,
@@ -786,7 +790,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 15.2,
+  "duracion_s": 18.6,
   "degradado": false,
   "muestreo": null,
   "performance": {
