@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-04T20:31:06+00:00",
-  "issued_local": "2026-12-04 14:31",
+  "issued_utc": "2026-12-04T20:45:55+00:00",
+  "issued_local": "2026-12-04 14:45",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,7 +12,7 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 299.3,
+    "bt_encima": 298.9,
     "contraste": 0.5,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
@@ -99,15 +99,19 @@
   "motion_bearing": null,
   "pressure": {
     "now_msl": 1014.6,
-    "now_surface": 818.9,
-    "fuente": "modelo",
+    "now_surface": 814.4,
+    "fuente": "sensor local",
     "sensor": {
-      "muestras": 1772,
-      "edad_min": 14.3,
+      "muestras": 1765,
+      "edad_min": 0.1,
       "cadencia_s": 60,
-      "horas": 29.7,
-      "factor": 1.2456,
-      "amplitud_diaria": 5.29
+      "horas": 30.0,
+      "factor": 1.2459,
+      "amplitud_diaria": 5.32,
+      "ventanas": [
+        "change_1h",
+        "change_3h"
+      ]
     },
     "change_1h": 0.4,
     "change_3h": -0.0,
@@ -115,7 +119,7 @@
     "change_24h": 1.1,
     "forecast_drop": 1.4,
     "forecast_drop_at": "Sat 05, 17:00",
-    "forecast_drop_in_h": 26.5,
+    "forecast_drop_in_h": 26.2,
     "level": "tranquilo",
     "trend": "estable",
     "series": [
@@ -621,9 +625,9 @@
     "ciclo_diario": 7.1
   },
   "temperatura": {
-    "ahora": 21.9,
-    "sensacion": 20.2,
-    "humedad": 40,
+    "ahora": 22.0,
+    "sensacion": 20.0,
+    "humedad": 39,
     "maxima": 22.0,
     "minima": 7.5,
     "serie": [
@@ -786,7 +790,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 17.0,
+  "duracion_s": 20.9,
   "degradado": false,
   "muestreo": null,
   "performance": {
