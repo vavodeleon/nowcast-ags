@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-05T00:15:49+00:00",
-  "issued_local": "2026-12-04 18:15",
+  "issued_utc": "2026-12-05T00:30:47+00:00",
+  "issued_local": "2026-12-04 18:30",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 286.2,
-    "contraste": -0.3,
+    "bt_encima": 285.5,
+    "contraste": -0.2,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": 0.0,
+    "precip_observada": null,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,8 +35,8 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.0,
-    "contraste_k": 0.0,
+    "frac": 0.017,
+    "contraste_k": 8.3,
     "de_dia": false
   },
   "frio": {
@@ -98,30 +98,29 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1014.3,
-    "now_surface": 814.1,
+    "now_msl": 1014.7,
+    "now_surface": 814.2,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1727,
       "edad_min": 0.8,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2459,
+      "factor": 1.2463,
       "amplitud_diaria": 5.31,
       "ventanas": [
-        "change_1h",
-        "change_3h"
+        "change_1h"
       ]
     },
     "change_1h": -0.1,
-    "change_3h": 0.2,
-    "change_6h": -0.6,
-    "change_24h": 0.3,
+    "change_3h": -1.0,
+    "change_6h": -1.0,
+    "change_24h": -0.1,
     "forecast_drop": 1.7,
     "forecast_drop_at": "Sat 05, 12:00",
-    "forecast_drop_in_h": 17.7,
+    "forecast_drop_in_h": 17.5,
     "level": "tranquilo",
-    "trend": "estable",
+    "trend": "bajando",
     "series": [
       {
         "t": "03 19:00",
@@ -625,23 +624,23 @@
     "ciclo_diario": 7.4
   },
   "temperatura": {
-    "ahora": 17.2,
-    "sensacion": 15.9,
-    "humedad": 58,
-    "maxima": 22.0,
+    "ahora": 16.8,
+    "sensacion": 15.6,
+    "humedad": 59,
+    "maxima": 21.8,
     "minima": 7.5,
     "serie": [
       {
         "t": "18:00",
         "fecha": "2026-12-04",
         "temp": 17.6,
-        "sensacion": 16.2
+        "sensacion": 16.3
       },
       {
         "t": "19:00",
         "fecha": "2026-12-04",
         "temp": 16.3,
-        "sensacion": 15.2
+        "sensacion": 15.1
       },
       {
         "t": "20:00",
@@ -695,37 +694,37 @@
         "t": "04:00",
         "fecha": "2026-12-05",
         "temp": 10.6,
-        "sensacion": 9.8
+        "sensacion": 9.9
       },
       {
         "t": "05:00",
         "fecha": "2026-12-05",
         "temp": 10.4,
-        "sensacion": 9.7
+        "sensacion": 9.6
       },
       {
         "t": "06:00",
         "fecha": "2026-12-05",
         "temp": 10.0,
-        "sensacion": 9.2
+        "sensacion": 9.1
       },
       {
         "t": "07:00",
         "fecha": "2026-12-05",
         "temp": 9.7,
-        "sensacion": 8.8
+        "sensacion": 8.7
       },
       {
         "t": "08:00",
         "fecha": "2026-12-05",
         "temp": 11.1,
-        "sensacion": 10.2
+        "sensacion": 10.3
       },
       {
         "t": "09:00",
         "fecha": "2026-12-05",
         "temp": 13.8,
-        "sensacion": 13.0
+        "sensacion": 12.9
       },
       {
         "t": "10:00",
@@ -743,43 +742,43 @@
         "t": "12:00",
         "fecha": "2026-12-05",
         "temp": 20.6,
-        "sensacion": 18.9
+        "sensacion": 18.3
       },
       {
         "t": "13:00",
         "fecha": "2026-12-05",
         "temp": 21.6,
-        "sensacion": 18.8
+        "sensacion": 18.3
       },
       {
         "t": "14:00",
         "fecha": "2026-12-05",
         "temp": 22.1,
-        "sensacion": 18.9
+        "sensacion": 18.6
       },
       {
         "t": "15:00",
         "fecha": "2026-12-05",
         "temp": 22.5,
-        "sensacion": 18.9
+        "sensacion": 18.2
       },
       {
         "t": "16:00",
         "fecha": "2026-12-05",
         "temp": 22.2,
-        "sensacion": 18.0
+        "sensacion": 17.4
       },
       {
         "t": "17:00",
         "fecha": "2026-12-05",
         "temp": 21.2,
-        "sensacion": 17.3
+        "sensacion": 16.8
       },
       {
         "t": "18:00",
         "fecha": "2026-12-05",
         "temp": 18.9,
-        "sensacion": 15.4
+        "sensacion": 14.8
       }
     ]
   },
@@ -790,7 +789,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 18.5,
+  "duracion_s": 17.1,
   "degradado": false,
   "muestreo": null,
   "performance": {
