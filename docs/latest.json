@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-08T01:45:48+00:00",
-  "issued_local": "2026-12-07 19:45",
+  "issued_utc": "2026-12-08T02:00:45+00:00",
+  "issued_local": "2026-12-07 20:00",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 283.5,
+    "bt_encima": 283.2,
     "contraste": 0.5,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": null,
+    "precip_observada": 0.0,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,7 +35,7 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.258,
+    "frac": 0.275,
     "contraste_k": 8.4,
     "de_dia": false
   },
@@ -54,9 +54,9 @@
       "modelos": 5
     },
     "aeropuerto": {
-      "obs_utc": "2026-12-08T00:40:00+00:00",
-      "temp": 20.0,
-      "rocio": 7.0,
+      "obs_utc": "2026-12-08T01:40:00+00:00",
+      "temp": 15.0,
+      "rocio": 8.0,
       "viento_de": "norte",
       "viento_kmh": 0
     }
@@ -98,38 +98,31 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1015.0,
-    "now_surface": 814.8,
+    "now_msl": 1015.1,
+    "now_surface": 815.0,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1796,
-      "edad_min": 0.6,
+      "edad_min": 0.5,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2458,
+      "factor": 1.2455,
       "amplitud_diaria": 5.53,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.0,
+    "change_1h": 0.1,
     "change_3h": 0.1,
     "change_6h": -0.4,
     "change_24h": 0.4,
     "forecast_drop": 0.5,
     "forecast_drop_at": "Wed 09, 03:00",
-    "forecast_drop_in_h": 31.2,
+    "forecast_drop_in_h": 31.0,
     "level": "tranquilo",
     "trend": "estable",
     "series": [
-      {
-        "t": "06 20:00",
-        "iso": "2026-12-07T02:00:00+00:00",
-        "msl": 1014.5,
-        "limpia": 1016.2,
-        "futuro": false
-      },
       {
         "t": "06 21:00",
         "iso": "2026-12-07T03:00:00+00:00",
@@ -274,7 +267,7 @@
         "t": "07 17:00",
         "iso": "2026-12-07T23:00:00+00:00",
         "msl": 1012.8,
-        "limpia": 1017.0,
+        "limpia": 1017.1,
         "futuro": false
       },
       {
@@ -296,7 +289,7 @@
         "iso": "2026-12-08T02:00:00+00:00",
         "msl": 1014.9,
         "limpia": 1016.6,
-        "futuro": true
+        "futuro": false
       },
       {
         "t": "07 21:00",
@@ -442,7 +435,7 @@
         "t": "08 17:00",
         "iso": "2026-12-08T23:00:00+00:00",
         "msl": 1014.3,
-        "limpia": 1018.5,
+        "limpia": 1018.6,
         "futuro": true
       },
       {
@@ -610,7 +603,7 @@
         "t": "09 17:00",
         "iso": "2026-12-09T23:00:00+00:00",
         "msl": 1014.0,
-        "limpia": 1018.2,
+        "limpia": 1018.3,
         "futuro": true
       },
       {
@@ -619,24 +612,25 @@
         "msl": 1014.8,
         "limpia": 1018.6,
         "futuro": true
+      },
+      {
+        "t": "09 19:00",
+        "iso": "2026-12-10T01:00:00+00:00",
+        "msl": 1015.7,
+        "limpia": 1018.6,
+        "futuro": true
       }
     ],
     "umbral_24h": 5.0,
     "ciclo_diario": 7.9
   },
   "temperatura": {
-    "ahora": 17.7,
-    "sensacion": 17.0,
-    "humedad": 54,
+    "ahora": 17.6,
+    "sensacion": 16.9,
+    "humedad": 55,
     "maxima": 23.0,
     "minima": 8.3,
     "serie": [
-      {
-        "t": "19:00",
-        "fecha": "2026-12-07",
-        "temp": 18.0,
-        "sensacion": 16.9
-      },
       {
         "t": "20:00",
         "fecha": "2026-12-07",
@@ -780,6 +774,12 @@
         "fecha": "2026-12-08",
         "temp": 18.8,
         "sensacion": 15.9
+      },
+      {
+        "t": "20:00",
+        "fecha": "2026-12-08",
+        "temp": 17.5,
+        "sensacion": 15.2
       }
     ]
   },
@@ -790,7 +790,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 17.8,
+  "duracion_s": 17.2,
   "degradado": false,
   "muestreo": null,
   "performance": {
