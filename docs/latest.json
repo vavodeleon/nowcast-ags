@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-11T10:45:46+00:00",
-  "issued_local": "2026-12-11 04:45",
+  "issued_utc": "2026-12-11T11:00:51+00:00",
+  "issued_local": "2026-12-11 05:00",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 276.4,
-    "contraste": 0.4,
+    "bt_encima": 276.2,
+    "contraste": 0.5,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": null,
+    "precip_observada": 0.0,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -24,18 +24,18 @@
   },
   "motion_speed_kmh": 120.0,
   "motion_from": "oeste",
-  "motion_confidence": 0.02,
+  "motion_confidence": 0.057,
   "motion_fuente": "infrarrojo (topes)",
   "motion_giro": false,
   "deriva": null,
   "motion_ir_from": "oeste",
   "motion_ir_kmh": 120.0,
-  "growth": 0.862,
+  "growth": 1.207,
   "cell_eta_min": null,
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.133,
+    "frac": 0.033,
     "contraste_k": 8.4,
     "de_dia": false
   },
@@ -43,11 +43,11 @@
     "frente": null,
     "helada": {
       "fecha": "2026-12-11",
-      "tmin_mediana": 7.9,
+      "tmin_mediana": 7.8,
       "spread": 1.9,
-      "tmin": 4.9,
-      "p": 0.205,
-      "sigma": 2.24,
+      "tmin": 4.8,
+      "p": 0.22,
+      "sigma": 2.26,
       "umbral": 3.0,
       "calibrada": true,
       "noches": 24,
@@ -98,50 +98,43 @@
   ],
   "motion_bearing": 72.0,
   "pressure": {
-    "now_msl": 1022.6,
-    "now_surface": 817.5,
+    "now_msl": 1022.7,
+    "now_surface": 817.6,
     "fuente": "sensor local",
     "sensor": {
-      "muestras": 1714,
-      "edad_min": 0.1,
+      "muestras": 1713,
+      "edad_min": 0.2,
       "cadencia_s": 60,
       "horas": 30.0,
       "factor": 1.2508,
-      "amplitud_diaria": 5.19,
+      "amplitud_diaria": 5.16,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": -0.7,
-    "change_3h": -1.1,
-    "change_6h": -1.9,
+    "change_1h": -0.6,
+    "change_3h": -0.9,
+    "change_6h": -1.6,
     "change_24h": 1.7,
     "forecast_drop": 7.4,
     "forecast_drop_at": "Fri 11, 23:00",
-    "forecast_drop_in_h": 18.2,
+    "forecast_drop_in_h": 18.0,
     "level": "alto",
     "trend": "bajando",
     "series": [
       {
-        "t": "10 05:00",
-        "iso": "2026-12-10T11:00:00+00:00",
-        "msl": 1020.9,
-        "limpia": 1019.7,
-        "futuro": false
-      },
-      {
         "t": "10 06:00",
         "iso": "2026-12-10T12:00:00+00:00",
         "msl": 1022.3,
-        "limpia": 1020.4,
+        "limpia": 1020.5,
         "futuro": false
       },
       {
         "t": "10 07:00",
         "iso": "2026-12-10T13:00:00+00:00",
         "msl": 1022.7,
-        "limpia": 1020.0,
+        "limpia": 1020.1,
         "futuro": false
       },
       {
@@ -183,91 +176,91 @@
         "t": "10 13:00",
         "iso": "2026-12-10T19:00:00+00:00",
         "msl": 1019.7,
-        "limpia": 1020.4,
+        "limpia": 1020.5,
         "futuro": false
       },
       {
         "t": "10 14:00",
         "iso": "2026-12-10T20:00:00+00:00",
         "msl": 1017.9,
-        "limpia": 1020.2,
+        "limpia": 1020.3,
         "futuro": false
       },
       {
         "t": "10 15:00",
         "iso": "2026-12-10T21:00:00+00:00",
         "msl": 1016.7,
-        "limpia": 1020.3,
+        "limpia": 1020.4,
         "futuro": false
       },
       {
         "t": "10 16:00",
         "iso": "2026-12-10T22:00:00+00:00",
         "msl": 1015.8,
-        "limpia": 1020.1,
+        "limpia": 1020.2,
         "futuro": false
       },
       {
         "t": "10 17:00",
         "iso": "2026-12-10T23:00:00+00:00",
         "msl": 1015.6,
-        "limpia": 1019.9,
+        "limpia": 1020.0,
         "futuro": false
       },
       {
         "t": "10 18:00",
         "iso": "2026-12-11T00:00:00+00:00",
         "msl": 1016.8,
-        "limpia": 1020.6,
+        "limpia": 1020.5,
         "futuro": false
       },
       {
         "t": "10 19:00",
         "iso": "2026-12-11T01:00:00+00:00",
         "msl": 1019.3,
-        "limpia": 1022.1,
+        "limpia": 1022.0,
         "futuro": false
       },
       {
         "t": "10 20:00",
         "iso": "2026-12-11T02:00:00+00:00",
         "msl": 1021.0,
-        "limpia": 1022.6,
+        "limpia": 1022.4,
         "futuro": false
       },
       {
         "t": "10 21:00",
         "iso": "2026-12-11T03:00:00+00:00",
         "msl": 1022.5,
-        "limpia": 1023.0,
+        "limpia": 1022.7,
         "futuro": false
       },
       {
         "t": "10 22:00",
         "iso": "2026-12-11T04:00:00+00:00",
         "msl": 1023.5,
-        "limpia": 1023.1,
+        "limpia": 1022.9,
         "futuro": false
       },
       {
         "t": "10 23:00",
         "iso": "2026-12-11T05:00:00+00:00",
         "msl": 1024.2,
-        "limpia": 1023.3,
+        "limpia": 1023.2,
         "futuro": false
       },
       {
         "t": "11 00:00",
         "iso": "2026-12-11T06:00:00+00:00",
         "msl": 1024.3,
-        "limpia": 1023.3,
+        "limpia": 1023.2,
         "futuro": false
       },
       {
         "t": "11 01:00",
         "iso": "2026-12-11T07:00:00+00:00",
         "msl": 1024.1,
-        "limpia": 1023.3,
+        "limpia": 1023.2,
         "futuro": false
       },
       {
@@ -281,35 +274,35 @@
         "t": "11 03:00",
         "iso": "2026-12-11T09:00:00+00:00",
         "msl": 1023.1,
-        "limpia": 1022.6,
+        "limpia": 1022.7,
         "futuro": false
       },
       {
         "t": "11 04:00",
         "iso": "2026-12-11T10:00:00+00:00",
         "msl": 1022.8,
-        "limpia": 1022.1,
+        "limpia": 1022.2,
         "futuro": false
       },
       {
         "t": "11 05:00",
         "iso": "2026-12-11T11:00:00+00:00",
         "msl": 1022.6,
-        "limpia": 1021.4,
-        "futuro": true
+        "limpia": 1021.5,
+        "futuro": false
       },
       {
         "t": "11 06:00",
         "iso": "2026-12-11T12:00:00+00:00",
         "msl": 1022.9,
-        "limpia": 1021.0,
+        "limpia": 1021.1,
         "futuro": true
       },
       {
         "t": "11 07:00",
         "iso": "2026-12-11T13:00:00+00:00",
         "msl": 1023.4,
-        "limpia": 1020.7,
+        "limpia": 1020.8,
         "futuro": true
       },
       {
@@ -351,91 +344,91 @@
         "t": "11 13:00",
         "iso": "2026-12-11T19:00:00+00:00",
         "msl": 1018.2,
-        "limpia": 1018.9,
+        "limpia": 1019.0,
         "futuro": true
       },
       {
         "t": "11 14:00",
         "iso": "2026-12-11T20:00:00+00:00",
         "msl": 1016.0,
-        "limpia": 1018.3,
+        "limpia": 1018.4,
         "futuro": true
       },
       {
         "t": "11 15:00",
         "iso": "2026-12-11T21:00:00+00:00",
         "msl": 1014.3,
-        "limpia": 1017.9,
+        "limpia": 1018.0,
         "futuro": true
       },
       {
         "t": "11 16:00",
         "iso": "2026-12-11T22:00:00+00:00",
         "msl": 1013.3,
-        "limpia": 1017.6,
+        "limpia": 1017.7,
         "futuro": true
       },
       {
         "t": "11 17:00",
         "iso": "2026-12-11T23:00:00+00:00",
         "msl": 1012.8,
-        "limpia": 1017.1,
+        "limpia": 1017.2,
         "futuro": true
       },
       {
         "t": "11 18:00",
         "iso": "2026-12-12T00:00:00+00:00",
         "msl": 1013.0,
-        "limpia": 1016.8,
+        "limpia": 1016.7,
         "futuro": true
       },
       {
         "t": "11 19:00",
         "iso": "2026-12-12T01:00:00+00:00",
         "msl": 1013.8,
-        "limpia": 1016.6,
+        "limpia": 1016.5,
         "futuro": true
       },
       {
         "t": "11 20:00",
         "iso": "2026-12-12T02:00:00+00:00",
         "msl": 1014.6,
-        "limpia": 1016.2,
+        "limpia": 1016.0,
         "futuro": true
       },
       {
         "t": "11 21:00",
         "iso": "2026-12-12T03:00:00+00:00",
         "msl": 1015.7,
-        "limpia": 1016.2,
+        "limpia": 1015.9,
         "futuro": true
       },
       {
         "t": "11 22:00",
         "iso": "2026-12-12T04:00:00+00:00",
         "msl": 1016.5,
-        "limpia": 1016.1,
+        "limpia": 1015.9,
         "futuro": true
       },
       {
         "t": "11 23:00",
         "iso": "2026-12-12T05:00:00+00:00",
         "msl": 1016.8,
-        "limpia": 1015.9,
+        "limpia": 1015.8,
         "futuro": true
       },
       {
         "t": "12 00:00",
         "iso": "2026-12-12T06:00:00+00:00",
         "msl": 1017.1,
-        "limpia": 1016.1,
+        "limpia": 1016.0,
         "futuro": true
       },
       {
         "t": "12 01:00",
         "iso": "2026-12-12T07:00:00+00:00",
         "msl": 1016.9,
-        "limpia": 1016.1,
+        "limpia": 1016.0,
         "futuro": true
       },
       {
@@ -449,35 +442,35 @@
         "t": "12 03:00",
         "iso": "2026-12-12T09:00:00+00:00",
         "msl": 1016.3,
-        "limpia": 1015.8,
+        "limpia": 1015.9,
         "futuro": true
       },
       {
         "t": "12 04:00",
         "iso": "2026-12-12T10:00:00+00:00",
         "msl": 1016.0,
-        "limpia": 1015.3,
+        "limpia": 1015.4,
         "futuro": true
       },
       {
         "t": "12 05:00",
         "iso": "2026-12-12T11:00:00+00:00",
         "msl": 1016.2,
-        "limpia": 1015.0,
+        "limpia": 1015.1,
         "futuro": true
       },
       {
         "t": "12 06:00",
         "iso": "2026-12-12T12:00:00+00:00",
         "msl": 1016.5,
-        "limpia": 1014.6,
+        "limpia": 1014.7,
         "futuro": true
       },
       {
         "t": "12 07:00",
         "iso": "2026-12-12T13:00:00+00:00",
         "msl": 1017.2,
-        "limpia": 1014.5,
+        "limpia": 1014.6,
         "futuro": true
       },
       {
@@ -519,91 +512,91 @@
         "t": "12 13:00",
         "iso": "2026-12-12T19:00:00+00:00",
         "msl": 1014.7,
-        "limpia": 1015.4,
+        "limpia": 1015.5,
         "futuro": true
       },
       {
         "t": "12 14:00",
         "iso": "2026-12-12T20:00:00+00:00",
         "msl": 1013.0,
-        "limpia": 1015.3,
+        "limpia": 1015.4,
         "futuro": true
       },
       {
         "t": "12 15:00",
         "iso": "2026-12-12T21:00:00+00:00",
         "msl": 1011.6,
-        "limpia": 1015.2,
+        "limpia": 1015.3,
         "futuro": true
       },
       {
         "t": "12 16:00",
         "iso": "2026-12-12T22:00:00+00:00",
         "msl": 1011.1,
-        "limpia": 1015.4,
+        "limpia": 1015.5,
         "futuro": true
       },
       {
         "t": "12 17:00",
         "iso": "2026-12-12T23:00:00+00:00",
         "msl": 1011.2,
-        "limpia": 1015.5,
+        "limpia": 1015.6,
         "futuro": true
       },
       {
         "t": "12 18:00",
         "iso": "2026-12-13T00:00:00+00:00",
         "msl": 1011.8,
-        "limpia": 1015.6,
+        "limpia": 1015.5,
         "futuro": true
       },
       {
         "t": "12 19:00",
         "iso": "2026-12-13T01:00:00+00:00",
         "msl": 1012.9,
-        "limpia": 1015.7,
+        "limpia": 1015.6,
         "futuro": true
       },
       {
         "t": "12 20:00",
         "iso": "2026-12-13T02:00:00+00:00",
         "msl": 1014.1,
-        "limpia": 1015.7,
+        "limpia": 1015.5,
         "futuro": true
       },
       {
         "t": "12 21:00",
         "iso": "2026-12-13T03:00:00+00:00",
         "msl": 1014.9,
-        "limpia": 1015.4,
+        "limpia": 1015.1,
         "futuro": true
       },
       {
         "t": "12 22:00",
         "iso": "2026-12-13T04:00:00+00:00",
         "msl": 1015.5,
-        "limpia": 1015.1,
+        "limpia": 1014.9,
         "futuro": true
       },
       {
         "t": "12 23:00",
         "iso": "2026-12-13T05:00:00+00:00",
         "msl": 1015.7,
-        "limpia": 1014.8,
+        "limpia": 1014.7,
         "futuro": true
       },
       {
         "t": "13 00:00",
         "iso": "2026-12-13T06:00:00+00:00",
         "msl": 1015.8,
-        "limpia": 1014.8,
+        "limpia": 1014.7,
         "futuro": true
       },
       {
         "t": "13 01:00",
         "iso": "2026-12-13T07:00:00+00:00",
         "msl": 1016.0,
-        "limpia": 1015.2,
+        "limpia": 1015.1,
         "futuro": true
       },
       {
@@ -617,7 +610,14 @@
         "t": "13 03:00",
         "iso": "2026-12-13T09:00:00+00:00",
         "msl": 1015.8,
-        "limpia": 1015.3,
+        "limpia": 1015.4,
+        "futuro": true
+      },
+      {
+        "t": "13 04:00",
+        "iso": "2026-12-13T10:00:00+00:00",
+        "msl": 1015.5,
+        "limpia": 1014.9,
         "futuro": true
       }
     ],
@@ -625,18 +625,12 @@
     "ciclo_diario": 7.9
   },
   "temperatura": {
-    "ahora": 8.0,
-    "sensacion": 5.2,
+    "ahora": 7.9,
+    "sensacion": 5.1,
     "humedad": 76,
     "maxima": 21.5,
     "minima": 7.4,
     "serie": [
-      {
-        "t": "04:00",
-        "fecha": "2026-12-11",
-        "temp": 8.4,
-        "sensacion": 5.6
-      },
       {
         "t": "05:00",
         "fecha": "2026-12-11",
@@ -780,6 +774,12 @@
         "fecha": "2026-12-12",
         "temp": 11.0,
         "sensacion": 9.9
+      },
+      {
+        "t": "05:00",
+        "fecha": "2026-12-12",
+        "temp": 10.5,
+        "sensacion": 9.4
       }
     ]
   },
@@ -790,7 +790,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 17.1,
+  "duracion_s": 17.9,
   "degradado": false,
   "muestreo": null,
   "performance": {
