@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-11T16:45:47+00:00",
-  "issued_local": "2026-12-11 10:45",
+  "issued_utc": "2026-12-11T17:00:46+00:00",
+  "issued_local": "2026-12-11 11:00",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 242.3,
-    "contraste": 24.1,
+    "bt_encima": 251.9,
+    "contraste": 8.3,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": null,
+    "precip_observada": 0.0,
     "forma": "nubes",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,8 +35,8 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.35,
-    "contraste_k": 42.5,
+    "frac": 0.833,
+    "contraste_k": 38.5,
     "de_dia": true
   },
   "frio": {
@@ -54,11 +54,11 @@
       "modelos": 5
     },
     "aeropuerto": {
-      "obs_utc": "2026-12-11T15:41:00+00:00",
-      "temp": 12.0,
+      "obs_utc": "2026-12-11T16:44:00+00:00",
+      "temp": 14.0,
       "rocio": 7.0,
       "viento_de": "norte",
-      "viento_kmh": 9
+      "viento_kmh": 0
     }
   },
   "cape": 15.0,
@@ -98,38 +98,31 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1021.7,
-    "now_surface": 818.5,
+    "now_msl": 1021.6,
+    "now_surface": 818.3,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1713,
-      "edad_min": 1.0,
+      "edad_min": 0.9,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2484,
-      "amplitud_diaria": 4.55,
+      "factor": 1.2483,
+      "amplitud_diaria": 4.56,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.0,
-    "change_3h": 0.6,
-    "change_6h": -2.0,
+    "change_1h": 0.2,
+    "change_3h": 0.4,
+    "change_6h": -1.9,
     "change_24h": -1.0,
     "forecast_drop": 7.9,
     "forecast_drop_at": "Sat 12, 00:00",
-    "forecast_drop_in_h": 13.2,
+    "forecast_drop_in_h": 13.0,
     "level": "alto",
     "trend": "bajando",
     "series": [
-      {
-        "t": "10 11:00",
-        "iso": "2026-12-10T17:00:00+00:00",
-        "msl": 1022.6,
-        "limpia": 1020.7,
-        "futuro": false
-      },
       {
         "t": "10 12:00",
         "iso": "2026-12-10T18:00:00+00:00",
@@ -176,21 +169,21 @@
         "t": "10 18:00",
         "iso": "2026-12-11T00:00:00+00:00",
         "msl": 1016.8,
-        "limpia": 1020.9,
+        "limpia": 1021.0,
         "futuro": false
       },
       {
         "t": "10 19:00",
         "iso": "2026-12-11T01:00:00+00:00",
         "msl": 1019.3,
-        "limpia": 1022.1,
+        "limpia": 1022.2,
         "futuro": false
       },
       {
         "t": "10 20:00",
         "iso": "2026-12-11T02:00:00+00:00",
         "msl": 1021.0,
-        "limpia": 1022.3,
+        "limpia": 1022.4,
         "futuro": false
       },
       {
@@ -204,7 +197,7 @@
         "t": "10 22:00",
         "iso": "2026-12-11T04:00:00+00:00",
         "msl": 1023.5,
-        "limpia": 1022.2,
+        "limpia": 1022.3,
         "futuro": false
       },
       {
@@ -239,7 +232,7 @@
         "t": "11 03:00",
         "iso": "2026-12-11T09:00:00+00:00",
         "msl": 1023.5,
-        "limpia": 1022.5,
+        "limpia": 1022.4,
         "futuro": false
       },
       {
@@ -253,14 +246,14 @@
         "t": "11 05:00",
         "iso": "2026-12-11T11:00:00+00:00",
         "msl": 1022.8,
-        "limpia": 1021.7,
+        "limpia": 1021.6,
         "futuro": false
       },
       {
         "t": "11 06:00",
         "iso": "2026-12-11T12:00:00+00:00",
         "msl": 1022.7,
-        "limpia": 1021.1,
+        "limpia": 1021.0,
         "futuro": false
       },
       {
@@ -274,7 +267,7 @@
         "t": "11 08:00",
         "iso": "2026-12-11T14:00:00+00:00",
         "msl": 1023.3,
-        "limpia": 1020.5,
+        "limpia": 1020.4,
         "futuro": false
       },
       {
@@ -296,7 +289,7 @@
         "iso": "2026-12-11T17:00:00+00:00",
         "msl": 1021.6,
         "limpia": 1019.7,
-        "futuro": true
+        "futuro": false
       },
       {
         "t": "11 12:00",
@@ -344,21 +337,21 @@
         "t": "11 18:00",
         "iso": "2026-12-12T00:00:00+00:00",
         "msl": 1013.1,
-        "limpia": 1017.2,
+        "limpia": 1017.3,
         "futuro": true
       },
       {
         "t": "11 19:00",
         "iso": "2026-12-12T01:00:00+00:00",
         "msl": 1013.8,
-        "limpia": 1016.6,
+        "limpia": 1016.7,
         "futuro": true
       },
       {
         "t": "11 20:00",
         "iso": "2026-12-12T02:00:00+00:00",
         "msl": 1014.7,
-        "limpia": 1016.0,
+        "limpia": 1016.1,
         "futuro": true
       },
       {
@@ -372,7 +365,7 @@
         "t": "11 22:00",
         "iso": "2026-12-12T04:00:00+00:00",
         "msl": 1016.6,
-        "limpia": 1015.3,
+        "limpia": 1015.4,
         "futuro": true
       },
       {
@@ -407,7 +400,7 @@
         "t": "12 03:00",
         "iso": "2026-12-12T09:00:00+00:00",
         "msl": 1016.4,
-        "limpia": 1015.4,
+        "limpia": 1015.3,
         "futuro": true
       },
       {
@@ -421,14 +414,14 @@
         "t": "12 05:00",
         "iso": "2026-12-12T11:00:00+00:00",
         "msl": 1016.1,
-        "limpia": 1015.0,
+        "limpia": 1014.9,
         "futuro": true
       },
       {
         "t": "12 06:00",
         "iso": "2026-12-12T12:00:00+00:00",
         "msl": 1016.5,
-        "limpia": 1014.9,
+        "limpia": 1014.8,
         "futuro": true
       },
       {
@@ -442,7 +435,7 @@
         "t": "12 08:00",
         "iso": "2026-12-12T14:00:00+00:00",
         "msl": 1018.2,
-        "limpia": 1015.4,
+        "limpia": 1015.3,
         "futuro": true
       },
       {
@@ -512,21 +505,21 @@
         "t": "12 18:00",
         "iso": "2026-12-13T00:00:00+00:00",
         "msl": 1012.0,
-        "limpia": 1016.1,
+        "limpia": 1016.2,
         "futuro": true
       },
       {
         "t": "12 19:00",
         "iso": "2026-12-13T01:00:00+00:00",
         "msl": 1013.0,
-        "limpia": 1015.8,
+        "limpia": 1015.9,
         "futuro": true
       },
       {
         "t": "12 20:00",
         "iso": "2026-12-13T02:00:00+00:00",
         "msl": 1014.2,
-        "limpia": 1015.5,
+        "limpia": 1015.6,
         "futuro": true
       },
       {
@@ -540,7 +533,7 @@
         "t": "12 22:00",
         "iso": "2026-12-13T04:00:00+00:00",
         "msl": 1015.8,
-        "limpia": 1014.5,
+        "limpia": 1014.6,
         "futuro": true
       },
       {
@@ -575,7 +568,7 @@
         "t": "13 03:00",
         "iso": "2026-12-13T09:00:00+00:00",
         "msl": 1015.7,
-        "limpia": 1014.7,
+        "limpia": 1014.6,
         "futuro": true
       },
       {
@@ -589,14 +582,14 @@
         "t": "13 05:00",
         "iso": "2026-12-13T11:00:00+00:00",
         "msl": 1015.9,
-        "limpia": 1014.8,
+        "limpia": 1014.7,
         "futuro": true
       },
       {
         "t": "13 06:00",
         "iso": "2026-12-13T12:00:00+00:00",
         "msl": 1016.7,
-        "limpia": 1015.1,
+        "limpia": 1015.0,
         "futuro": true
       },
       {
@@ -610,7 +603,7 @@
         "t": "13 08:00",
         "iso": "2026-12-13T14:00:00+00:00",
         "msl": 1018.1,
-        "limpia": 1015.3,
+        "limpia": 1015.2,
         "futuro": true
       },
       {
@@ -619,24 +612,25 @@
         "msl": 1018.7,
         "limpia": 1015.6,
         "futuro": true
+      },
+      {
+        "t": "13 10:00",
+        "iso": "2026-12-13T16:00:00+00:00",
+        "msl": 1018.1,
+        "limpia": 1015.3,
+        "futuro": true
       }
     ],
     "umbral_24h": 5.0,
-    "ciclo_diario": 7.9
+    "ciclo_diario": 8.0
   },
   "temperatura": {
-    "ahora": 14.8,
-    "sensacion": 13.4,
-    "humedad": 54,
+    "ahora": 15.4,
+    "sensacion": 14.3,
+    "humedad": 53,
     "maxima": 21.3,
     "minima": 7.4,
     "serie": [
-      {
-        "t": "10:00",
-        "fecha": "2026-12-11",
-        "temp": 12.8,
-        "sensacion": 10.9
-      },
       {
         "t": "11:00",
         "fecha": "2026-12-11",
@@ -780,6 +774,12 @@
         "fecha": "2026-12-12",
         "temp": 17.2,
         "sensacion": 15.4
+      },
+      {
+        "t": "11:00",
+        "fecha": "2026-12-12",
+        "temp": 19.6,
+        "sensacion": 17.3
       }
     ]
   },
@@ -790,7 +790,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 17.7,
+  "duracion_s": 17.4,
   "degradado": false,
   "muestreo": null,
   "performance": {
