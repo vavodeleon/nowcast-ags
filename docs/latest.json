@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-14T04:15:52+00:00",
-  "issued_local": "2026-12-13 22:15",
+  "issued_utc": "2026-12-14T04:30:47+00:00",
+  "issued_local": "2026-12-13 22:30",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 251.4,
-    "contraste": 4.0,
+    "bt_encima": 256.0,
+    "contraste": -0.6,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": 0.0,
+    "precip_observada": null,
     "forma": "nubes",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,15 +35,15 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 1.0,
-    "contraste_k": 29.7,
+    "frac": 0.975,
+    "contraste_k": 25.4,
     "de_dia": false
   },
   "frio": {
     "frente": {
       "eta_utc": "2026-12-15T15:00:00+00:00",
       "eta_local": "mar 15 ~09:00",
-      "en_h": 34.7,
+      "en_h": 34.5,
       "modelos": "5 de 5",
       "margen_h": 5.5,
       "max_antes": 23,
@@ -88,7 +88,7 @@
     ]
   },
   "model_probs_1h": {
-    "ecmwf_ifs025": 0.01,
+    "ecmwf_ifs025": 0.02,
     "gfs_seamless": 0.0,
     "icon_seamless": 0.0,
     "gem_seamless": 0.0
@@ -109,28 +109,28 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1014.4,
-    "now_surface": 812.9,
+    "now_msl": 1014.8,
+    "now_surface": 813.0,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1772,
       "edad_min": 0.1,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2478,
+      "factor": 1.2482,
       "amplitud_diaria": 4.47,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.0,
-    "change_3h": -0.5,
+    "change_1h": 0.2,
+    "change_3h": -0.4,
     "change_6h": -0.1,
-    "change_24h": -1.5,
+    "change_24h": -1.4,
     "forecast_drop": 2.8,
     "forecast_drop_at": "Mon 14, 06:00",
-    "forecast_drop_in_h": 7.7,
+    "forecast_drop_in_h": 7.5,
     "level": "tranquilo",
     "trend": "estable",
     "series": [
@@ -636,9 +636,9 @@
     "ciclo_diario": 7.1
   },
   "temperatura": {
-    "ahora": 14.5,
+    "ahora": 14.4,
     "sensacion": 12.9,
-    "humedad": 69,
+    "humedad": 70,
     "maxima": 21.9,
     "minima": 10.0,
     "serie": [
@@ -801,7 +801,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 17.8,
+  "duracion_s": 36.6,
   "degradado": false,
   "muestreo": null,
   "performance": {
