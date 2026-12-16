@@ -1,20 +1,20 @@
 {
-  "issued_utc": "2026-12-16T16:00:53+00:00",
-  "issued_local": "2026-12-16 10:00",
+  "issued_utc": "2026-12-16T16:15:51+00:00",
+  "issued_local": "2026-12-16 10:15",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
     "45": 0.02,
     "60": 0.02,
-    "90": 0.02,
+    "90": 0.021,
     "120": 0.02,
     "180": 0.02
   },
-  "raining_now": 0.005,
+  "raining_now": 0.312,
   "ahora": {
-    "bt_encima": 234.9,
-    "contraste": 29.4,
-    "fraccion_fria": 0.11,
+    "bt_encima": 229.2,
+    "contraste": 34.9,
+    "fraccion_fria": 0.13,
     "rayos_cerca": 0,
     "precip_observada": 0.0,
     "forma": "nucleo",
@@ -24,84 +24,76 @@
   },
   "motion_speed_kmh": 120.0,
   "motion_from": "oeste",
-  "motion_confidence": 0.366,
+  "motion_confidence": 0.391,
   "motion_fuente": "infrarrojo (topes)",
   "motion_giro": false,
   "deriva": null,
   "motion_ir_from": "oeste",
   "motion_ir_kmh": 120.0,
-  "growth": 1.136,
-  "cell_eta_min": 15.0,
-  "cell_km": 25.2,
+  "growth": 1.168,
+  "cell_eta_min": 5.0,
+  "cell_km": 12.5,
   "celda": {
-    "lat": 21.7848,
-    "lon": -102.5177,
-    "km": 25.2,
-    "eta_min": 15.0,
-    "intensidad": 0.681,
-    "radio_km": 22.0,
-    "rumbo": 80.6,
+    "lat": 21.9072,
+    "lon": -102.3773,
+    "km": 12.5,
+    "eta_min": 5.0,
+    "intensidad": 0.755,
+    "radio_km": 10.5,
+    "rumbo": 80.3,
     "kmh": 120.0,
     "trayectoria": [
       [
-        21.7848,
-        -102.5177
+        21.9072,
+        -102.3773
       ],
       [
-        21.7996,
-        -102.422
+        21.9223,
+        -102.2816
       ],
       [
-        21.8143,
-        -102.3262
+        21.9374,
+        -102.1859
       ],
       [
-        21.8289,
-        -102.2305
+        21.9521,
+        -102.0902
       ],
       [
-        21.8435,
-        -102.1347
+        21.9666,
+        -101.9944
       ],
       [
-        21.8581,
-        -102.0389
+        21.9808,
+        -101.8986
       ],
       [
-        21.8726,
-        -101.9431
+        21.9948,
+        -101.8027
       ],
       [
-        21.8872,
-        -101.8474
-      ],
-      [
-        21.9017,
-        -101.7516
-      ],
-      [
-        21.9161,
-        -101.6558
+        22.0088,
+        -101.7068
       ]
     ]
   },
   "nube_baja": {
-    "frac": 0.025,
-    "contraste_k": 37.5,
+    "frac": 0.083,
+    "contraste_k": 39.9,
     "de_dia": true
   },
   "frio": {
     "frente": {
       "eta_utc": "2026-12-18T22:00:00+00:00",
       "eta_local": "vie 18 ~16:00",
-      "en_h": 54.0,
-      "modelos": "3 de 5",
+      "en_h": 53.7,
+      "modelos": "2 de 5",
       "margen_h": 0.0,
       "max_antes": 23,
       "max_despues": 13,
-      "racha_kmh": 30,
+      "racha_kmh": 29,
       "viento_de": "noreste",
-      "enfria_700": -0.5
+      "enfria_700": -0.3
     },
     "helada": {
       "fecha": "2026-12-17",
@@ -160,28 +152,28 @@
   ],
   "motion_bearing": 80.6,
   "pressure": {
-    "now_msl": 1019.9,
+    "now_msl": 1019.8,
     "now_surface": 816.8,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1519,
-      "edad_min": 0.3,
+      "edad_min": 0.2,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2487,
-      "amplitud_diaria": 5.21,
+      "factor": 1.2486,
+      "amplitud_diaria": 5.22,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.4,
-    "change_3h": 0.8,
+    "change_1h": 0.3,
+    "change_3h": 0.7,
     "change_6h": -0.8,
     "change_24h": 0.1,
     "forecast_drop": 0.1,
     "forecast_drop_at": "Wed 16, 16:00",
-    "forecast_drop_in_h": 6.0,
+    "forecast_drop_in_h": 5.7,
     "level": "tranquilo",
     "trend": "estable",
     "series": [
@@ -687,9 +679,9 @@
     "ciclo_diario": 7.2
   },
   "temperatura": {
-    "ahora": 13.9,
-    "sensacion": 12.5,
-    "humedad": 56,
+    "ahora": 14.7,
+    "sensacion": 13.2,
+    "humedad": 51,
     "maxima": 23.0,
     "minima": 6.0,
     "serie": [
@@ -852,15 +844,9 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 24.8,
+  "duracion_s": 24.9,
   "degradado": false,
-  "muestreo": {
-    "id": 93,
-    "pregunta": "¿Está lloviendo ahora mismo donde estás?",
-    "preguntado_utc": "2026-12-16T16:01:34.951562+00:00",
-    "vence_utc": "2026-12-16T16:31:34.951562+00:00",
-    "vence_local": "10:31"
-  },
+  "muestreo": null,
   "performance": {
     "15": {
       "n": 2013,
