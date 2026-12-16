@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-16T18:15:52+00:00",
-  "issued_local": "2026-12-16 12:15",
+  "issued_utc": "2026-12-16T18:30:52+00:00",
+  "issued_local": "2026-12-16 12:30",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 252.2,
-    "contraste": 10.1,
-    "fraccion_fria": 0.19,
+    "bt_encima": 269.8,
+    "contraste": -8.1,
+    "fraccion_fria": 0.23,
     "rayos_cerca": 0,
-    "precip_observada": 0.0,
+    "precip_observada": null,
     "forma": "nubes",
     "lloviendo": false,
     "corroborado_por": "",
@@ -24,81 +24,26 @@
   },
   "motion_speed_kmh": 120.0,
   "motion_from": "oeste",
-  "motion_confidence": 0.035,
+  "motion_confidence": 0.365,
   "motion_fuente": "infrarrojo (topes)",
   "motion_giro": false,
   "deriva": null,
   "motion_ir_from": "oeste",
   "motion_ir_kmh": 120.0,
-  "growth": 1.047,
-  "cell_eta_min": 20.0,
-  "cell_km": 46.0,
-  "celda": {
-    "lat": 22.0165,
-    "lon": -102.6842,
-    "km": 46.0,
-    "eta_min": 20.0,
-    "intensidad": 0.589,
-    "radio_km": 34.3,
-    "rumbo": 80.5,
-    "kmh": 120.0,
-    "trayectoria": [
-      [
-        22.0165,
-        -102.6842
-      ],
-      [
-        22.0315,
-        -102.5885
-      ],
-      [
-        22.0462,
-        -102.4927
-      ],
-      [
-        22.0607,
-        -102.3969
-      ],
-      [
-        22.0749,
-        -102.3011
-      ],
-      [
-        22.0886,
-        -102.2052
-      ],
-      [
-        22.1011,
-        -102.1092
-      ],
-      [
-        22.1126,
-        -102.0131
-      ],
-      [
-        22.1232,
-        -101.9169
-      ],
-      [
-        22.133,
-        -101.8207
-      ],
-      [
-        22.1422,
-        -101.7244
-      ]
-    ]
-  },
+  "growth": 1.001,
+  "cell_eta_min": null,
+  "cell_km": null,
+  "celda": null,
   "nube_baja": {
-    "frac": 0.875,
-    "contraste_k": 30.8,
+    "frac": 0.75,
+    "contraste_k": 20.0,
     "de_dia": true
   },
   "frio": {
     "frente": {
       "eta_utc": "2026-12-18T23:00:00+00:00",
       "eta_local": "vie 18 ~17:00",
-      "en_h": 52.7,
+      "en_h": 52.5,
       "modelos": "2 de 5",
       "margen_h": 0.5,
       "max_antes": 23,
@@ -162,30 +107,30 @@
       -99.53587404832054
     ]
   ],
-  "motion_bearing": 80.2,
+  "motion_bearing": 80.0,
   "pressure": {
-    "now_msl": 1017.4,
-    "now_surface": 815.6,
+    "now_msl": 1015.5,
+    "now_surface": 815.2,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1519,
       "edad_min": 0.2,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2475,
+      "factor": 1.2457,
       "amplitud_diaria": 5.25,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": -0.3,
-    "change_3h": 0.1,
-    "change_6h": 0.2,
-    "change_24h": 0.2,
+    "change_1h": -0.4,
+    "change_3h": -0.1,
+    "change_6h": -0.2,
+    "change_24h": 0.4,
     "forecast_drop": 0.1,
     "forecast_drop_at": "Wed 16, 16:00",
-    "forecast_drop_in_h": 3.7,
+    "forecast_drop_in_h": 3.5,
     "level": "tranquilo",
     "trend": "estable",
     "series": [
@@ -691,9 +636,9 @@
     "ciclo_diario": 7.0
   },
   "temperatura": {
-    "ahora": 19.9,
-    "sensacion": 18.1,
-    "humedad": 34,
+    "ahora": 20.3,
+    "sensacion": 18.4,
+    "humedad": 33,
     "maxima": 23.0,
     "minima": 6.0,
     "serie": [
@@ -856,7 +801,7 @@
     "dist_km": null,
     "dist_min_hora_km": 215.9
   },
-  "duracion_s": 20.8,
+  "duracion_s": 18.9,
   "degradado": false,
   "muestreo": null,
   "performance": {
