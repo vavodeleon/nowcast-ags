@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "emitido_utc": "2026-12-19T03:00:58+00:00",
-  "hora": "21:00",
+  "emitido_utc": "2026-12-19T03:16:05+00:00",
+  "hora": "21:16",
   "icono": "🌦️",
   "titular": "Puede llover",
   "apoyo": "Conviene llevar paraguas por si acaso.",
@@ -9,15 +9,15 @@
   "p": [
     {
       "min": 15,
-      "p": 0.538
+      "p": 0.606
     },
     {
       "min": 30,
-      "p": 0.652
+      "p": 0.655
     },
     {
       "min": 45,
-      "p": 0.664
+      "p": 0.666
     },
     {
       "min": 60,
@@ -25,19 +25,24 @@
     },
     {
       "min": 90,
-      "p": 0.707
+      "p": 0.701
     },
     {
       "min": 120,
-      "p": 0.722
+      "p": 0.71
     },
     {
       "min": 180,
-      "p": 0.748
+      "p": 0.765
     }
   ],
   "p60": 0.668,
-  "celda": null,
+  "celda": {
+    "eta_min": 100,
+    "km": 204,
+    "desde": "suroeste",
+    "intensidad": 0.476
+  },
   "giro": false,
   "nube_baja": true,
   "degradado": false
