@@ -1,27 +1,27 @@
 {
   "v": 1,
-  "emitido_utc": "2026-12-19T12:16:02+00:00",
-  "hora": "06:16",
-  "icono": "☁️",
-  "titular": "Sin lluvia por ahora",
-  "apoyo": "Pero hay celdas cerca; la cosa puede cambiar.",
-  "color": "amarillo",
+  "emitido_utc": "2026-12-19T12:31:08+00:00",
+  "hora": "06:31",
+  "icono": "🌤️",
+  "titular": "Poco probable",
+  "apoyo": "No parece que vaya a llover pronto.",
+  "color": "azul",
   "p": [
     {
       "min": 15,
-      "p": 0.359
+      "p": 0.354
     },
     {
       "min": 30,
-      "p": 0.36
+      "p": 0.351
     },
     {
       "min": 45,
-      "p": 0.341
+      "p": 0.345
     },
     {
       "min": 60,
-      "p": 0.351
+      "p": 0.406
     },
     {
       "min": 90,
@@ -29,16 +29,21 @@
     },
     {
       "min": 120,
-      "p": 0.371
+      "p": 0.415
     },
     {
       "min": 180,
-      "p": 0.46
+      "p": 0.421
     }
   ],
-  "p60": 0.351,
-  "celda": null,
+  "p60": 0.406,
+  "celda": {
+    "eta_min": 50,
+    "km": 96,
+    "desde": "oeste",
+    "intensidad": 0.445
+  },
   "giro": false,
-  "nube_baja": false,
+  "nube_baja": true,
   "degradado": false
 }
