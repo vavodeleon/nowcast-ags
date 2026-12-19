@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "emitido_utc": "2026-12-19T10:31:10+00:00",
-  "hora": "04:31",
+  "emitido_utc": "2026-12-19T10:46:15+00:00",
+  "hora": "04:46",
   "icono": "🌤️",
   "titular": "Poco probable",
   "apoyo": "No parece que vaya a llover pronto.",
@@ -9,15 +9,15 @@
   "p": [
     {
       "min": 15,
-      "p": 0.381
-    },
-    {
-      "min": 30,
       "p": 0.386
     },
     {
+      "min": 30,
+      "p": 0.393
+    },
+    {
       "min": 45,
-      "p": 0.367
+      "p": 0.343
     },
     {
       "min": 60,
@@ -25,19 +25,24 @@
     },
     {
       "min": 90,
-      "p": 0.339
+      "p": 0.345
     },
     {
       "min": 120,
-      "p": 0.304
+      "p": 0.309
     },
     {
       "min": 180,
-      "p": 0.335
+      "p": 0.343
     }
   ],
   "p60": 0.34,
-  "celda": null,
+  "celda": {
+    "eta_min": 110,
+    "km": 216,
+    "desde": "oeste",
+    "intensidad": 0.52
+  },
   "giro": false,
   "nube_baja": false,
   "degradado": false
