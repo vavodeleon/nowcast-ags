@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "emitido_utc": "2026-12-20T00:31:05+00:00",
-  "hora": "18:31",
-  "icono": "🌦️",
-  "titular": "Puede llover",
-  "apoyo": "Conviene llevar paraguas por si acaso.",
-  "color": "naranja",
+  "emitido_utc": "2026-12-20T00:46:07+00:00",
+  "hora": "18:46",
+  "icono": "⛈️",
+  "titular": "Lluvia en ~85 min",
+  "apoyo": "Viene una celda desde el suroeste, a 120 km/h.",
+  "color": "rojo",
   "p": [
     {
       "min": 15,
@@ -13,11 +13,11 @@
     },
     {
       "min": 30,
-      "p": 0.54
+      "p": 0.538
     },
     {
       "min": 45,
-      "p": 0.548
+      "p": 0.534
     },
     {
       "min": 60,
@@ -29,15 +29,20 @@
     },
     {
       "min": 120,
-      "p": 0.543
+      "p": 0.538
     },
     {
       "min": 180,
-      "p": 0.651
+      "p": 0.653
     }
   ],
   "p60": 0.544,
-  "celda": null,
+  "celda": {
+    "eta_min": 85,
+    "km": 168,
+    "desde": "suroeste",
+    "intensidad": 0.395
+  },
   "giro": false,
   "nube_baja": null,
   "degradado": false
