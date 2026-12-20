@@ -1,22 +1,22 @@
 {
-  "issued_utc": "2026-12-20T16:16:03+00:00",
-  "issued_local": "2026-12-20 10:16",
+  "issued_utc": "2026-12-20T16:31:05+00:00",
+  "issued_local": "2026-12-20 10:31",
   "probabilities": {
-    "15": 0.218,
-    "30": 0.197,
-    "45": 0.194,
-    "60": 0.181,
-    "90": 0.151,
-    "120": 0.146,
-    "180": 0.165
+    "15": 0.216,
+    "30": 0.202,
+    "45": 0.198,
+    "60": 0.169,
+    "90": 0.155,
+    "120": 0.158,
+    "180": 0.203
   },
   "raining_now": 0.0,
   "ahora": {
     "bt_encima": 253.7,
-    "contraste": 2.0,
+    "contraste": 1.0,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": 0.2,
+    "precip_observada": null,
     "forma": "nubes",
     "lloviendo": false,
     "corroborado_por": "",
@@ -24,19 +24,19 @@
   },
   "motion_speed_kmh": 120.0,
   "motion_from": "oeste",
-  "motion_confidence": 0.036,
+  "motion_confidence": 0.126,
   "motion_fuente": "infrarrojo (topes)",
   "motion_giro": false,
   "deriva": null,
   "motion_ir_from": "oeste",
   "motion_ir_kmh": 120.0,
-  "growth": 0.94,
+  "growth": 0.974,
   "cell_eta_min": null,
   "cell_km": null,
   "celda": null,
   "nube_baja": {
     "frac": 1.0,
-    "contraste_k": 34.1,
+    "contraste_k": 35.2,
     "de_dia": true
   },
   "frio": {
@@ -77,10 +77,10 @@
     ]
   },
   "model_probs_1h": {
-    "ecmwf_ifs025": 0.22,
-    "gfs_seamless": 0.09,
-    "icon_seamless": 0.35,
-    "gem_seamless": 0.32
+    "ecmwf_ifs025": 0.12,
+    "gfs_seamless": 0.06,
+    "icon_seamless": 0.38,
+    "gem_seamless": 0.29
   },
   "confidence": "baja",
   "calibration_n": 59971,
@@ -96,30 +96,30 @@
       -99.53587404832054
     ]
   ],
-  "motion_bearing": 68.0,
+  "motion_bearing": 69.9,
   "pressure": {
-    "now_msl": 1019.6,
-    "now_surface": 816.8,
+    "now_msl": 1019.2,
+    "now_surface": 816.7,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1799,
       "edad_min": 0.6,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2483,
-      "amplitud_diaria": 4.95,
+      "factor": 1.248,
+      "amplitud_diaria": 4.97,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": -0.1,
-    "change_3h": 0.3,
-    "change_6h": 0.3,
-    "change_24h": -1.5,
+    "change_1h": -0.3,
+    "change_3h": 0.7,
+    "change_6h": 0.5,
+    "change_24h": -0.6,
     "forecast_drop": 4.0,
     "forecast_drop_at": "Mon 21, 18:00",
-    "forecast_drop_in_h": 31.7,
+    "forecast_drop_in_h": 31.5,
     "level": "vigilancia",
     "trend": "estable",
     "series": [
@@ -625,9 +625,9 @@
     "ciclo_diario": 5.8
   },
   "temperatura": {
-    "ahora": 13.4,
-    "sensacion": 12.5,
-    "humedad": 90,
+    "ahora": 13.7,
+    "sensacion": 12.7,
+    "humedad": 88,
     "maxima": 16.6,
     "minima": 11.3,
     "serie": [
@@ -790,14 +790,14 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 23.1,
+  "duracion_s": 22.9,
   "degradado": false,
   "muestreo": null,
   "performance": {
     "15": {
       "n": 2014,
       "brier": 0.0253,
-      "skill_vs_climatologia": 0.414,
+      "skill_vs_climatologia": 0.413,
       "acierto_binario": 0.966,
       "frecuencia_lluvia": 0.045
     },
@@ -818,7 +818,7 @@
     "60": {
       "n": 2011,
       "brier": 0.0248,
-      "skill_vs_climatologia": 0.426,
+      "skill_vs_climatologia": 0.425,
       "acierto_binario": 0.966,
       "frecuencia_lluvia": 0.045
     },
