@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-21T14:46:04+00:00",
-  "issued_local": "2026-12-21 08:46",
+  "issued_utc": "2026-12-21T15:01:19+00:00",
+  "issued_local": "2026-12-21 09:01",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 283.1,
-    "contraste": -0.8,
+    "bt_encima": 283.9,
+    "contraste": -0.5,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": null,
+    "precip_observada": 0.0,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -41,16 +41,16 @@
   },
   "frio": {
     "frente": {
-      "eta_utc": "2026-12-24T10:00:00+00:00",
-      "eta_local": "jue 24 ~04:00",
-      "en_h": 67.2,
-      "modelos": "3 de 5",
-      "margen_h": 34.5,
-      "max_antes": 19,
-      "max_despues": 22,
-      "racha_kmh": 24,
-      "viento_de": "noroeste",
-      "enfria_700": 2.0
+      "eta_utc": "2026-12-24T12:00:00+00:00",
+      "eta_local": "jue 24 ~06:00",
+      "en_h": 69.0,
+      "modelos": "4 de 5",
+      "margen_h": 4.5,
+      "max_antes": 21,
+      "max_despues": -3,
+      "racha_kmh": 25,
+      "viento_de": "norte",
+      "enfria_700": null
     },
     "helada": {
       "fecha": "2026-12-21",
@@ -65,14 +65,14 @@
       "modelos": 5
     },
     "aeropuerto": {
-      "obs_utc": "2026-12-21T13:40:00+00:00",
-      "temp": 9.0,
-      "rocio": 8.0,
+      "obs_utc": "2026-12-21T14:42:00+00:00",
+      "temp": 12.0,
+      "rocio": 10.0,
       "viento_de": "norte",
-      "viento_kmh": 13
+      "viento_kmh": 0
     }
   },
-  "cape": 40.0,
+  "cape": 60.0,
   "radar_coverage": 0.0,
   "radar_usable": false,
   "primary_sensor": "infrarrojo (GOES-19)",
@@ -88,7 +88,7 @@
     ]
   },
   "model_probs_1h": {
-    "ecmwf_ifs025": 0.0,
+    "ecmwf_ifs025": 0.02,
     "gfs_seamless": 0.0,
     "icon_seamless": 0.0,
     "gem_seamless": 0.0
@@ -109,43 +109,36 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1019.8,
-    "now_surface": 816.4,
+    "now_msl": 1019.9,
+    "now_surface": 816.6,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1786,
-      "edad_min": 0.9,
+      "edad_min": 0.1,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.249,
+      "factor": 1.2489,
       "amplitud_diaria": 3.39,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.1,
-    "change_3h": -0.2,
-    "change_6h": -0.9,
+    "change_1h": 0.2,
+    "change_3h": 0.1,
+    "change_6h": -1.0,
     "change_24h": -0.5,
     "forecast_drop": 5.0,
     "forecast_drop_at": "Mon 21, 18:00",
-    "forecast_drop_in_h": 9.2,
+    "forecast_drop_in_h": 9.0,
     "level": "alto",
-    "trend": "estable",
+    "trend": "bajando",
     "series": [
-      {
-        "t": "20 09:00",
-        "iso": "2026-12-20T15:00:00+00:00",
-        "msl": 1020.2,
-        "limpia": 1017.8,
-        "futuro": false
-      },
       {
         "t": "20 10:00",
         "iso": "2026-12-20T16:00:00+00:00",
         "msl": 1019.7,
-        "limpia": 1017.5,
+        "limpia": 1017.4,
         "futuro": false
       },
       {
@@ -180,14 +173,14 @@
         "t": "20 15:00",
         "iso": "2026-12-20T21:00:00+00:00",
         "msl": 1015.8,
-        "limpia": 1019.0,
+        "limpia": 1019.1,
         "futuro": false
       },
       {
         "t": "20 16:00",
         "iso": "2026-12-20T22:00:00+00:00",
         "msl": 1015.6,
-        "limpia": 1019.3,
+        "limpia": 1019.4,
         "futuro": false
       },
       {
@@ -201,7 +194,7 @@
         "t": "20 18:00",
         "iso": "2026-12-21T00:00:00+00:00",
         "msl": 1016.7,
-        "limpia": 1019.7,
+        "limpia": 1019.8,
         "futuro": false
       },
       {
@@ -229,14 +222,14 @@
         "t": "20 22:00",
         "iso": "2026-12-21T04:00:00+00:00",
         "msl": 1018.5,
-        "limpia": 1017.3,
+        "limpia": 1017.4,
         "futuro": false
       },
       {
         "t": "20 23:00",
         "iso": "2026-12-21T05:00:00+00:00",
         "msl": 1018.5,
-        "limpia": 1016.9,
+        "limpia": 1017.0,
         "futuro": false
       },
       {
@@ -278,14 +271,14 @@
         "t": "21 05:00",
         "iso": "2026-12-21T11:00:00+00:00",
         "msl": 1018.1,
-        "limpia": 1017.6,
+        "limpia": 1017.5,
         "futuro": false
       },
       {
         "t": "21 06:00",
         "iso": "2026-12-21T12:00:00+00:00",
         "msl": 1018.1,
-        "limpia": 1017.1,
+        "limpia": 1017.0,
         "futuro": false
       },
       {
@@ -299,21 +292,21 @@
         "t": "21 08:00",
         "iso": "2026-12-21T14:00:00+00:00",
         "msl": 1019.2,
-        "limpia": 1017.0,
+        "limpia": 1016.9,
         "futuro": false
       },
       {
         "t": "21 09:00",
         "iso": "2026-12-21T15:00:00+00:00",
         "msl": 1019.7,
-        "limpia": 1017.3,
-        "futuro": true
+        "limpia": 1017.2,
+        "futuro": false
       },
       {
         "t": "21 10:00",
         "iso": "2026-12-21T16:00:00+00:00",
         "msl": 1019.5,
-        "limpia": 1017.3,
+        "limpia": 1017.2,
         "futuro": true
       },
       {
@@ -348,14 +341,14 @@
         "t": "21 15:00",
         "iso": "2026-12-21T21:00:00+00:00",
         "msl": 1011.8,
-        "limpia": 1015.0,
+        "limpia": 1015.1,
         "futuro": true
       },
       {
         "t": "21 16:00",
         "iso": "2026-12-21T22:00:00+00:00",
         "msl": 1011.0,
-        "limpia": 1014.7,
+        "limpia": 1014.8,
         "futuro": true
       },
       {
@@ -369,7 +362,7 @@
         "t": "21 18:00",
         "iso": "2026-12-22T00:00:00+00:00",
         "msl": 1011.7,
-        "limpia": 1014.7,
+        "limpia": 1014.8,
         "futuro": true
       },
       {
@@ -397,14 +390,14 @@
         "t": "21 22:00",
         "iso": "2026-12-22T04:00:00+00:00",
         "msl": 1015.6,
-        "limpia": 1014.4,
+        "limpia": 1014.5,
         "futuro": true
       },
       {
         "t": "21 23:00",
         "iso": "2026-12-22T05:00:00+00:00",
         "msl": 1015.9,
-        "limpia": 1014.3,
+        "limpia": 1014.4,
         "futuro": true
       },
       {
@@ -446,14 +439,14 @@
         "t": "22 05:00",
         "iso": "2026-12-22T11:00:00+00:00",
         "msl": 1014.5,
-        "limpia": 1014.0,
+        "limpia": 1013.9,
         "futuro": true
       },
       {
         "t": "22 06:00",
         "iso": "2026-12-22T12:00:00+00:00",
         "msl": 1015.0,
-        "limpia": 1014.0,
+        "limpia": 1013.9,
         "futuro": true
       },
       {
@@ -467,21 +460,21 @@
         "t": "22 08:00",
         "iso": "2026-12-22T14:00:00+00:00",
         "msl": 1015.9,
-        "limpia": 1013.7,
+        "limpia": 1013.6,
         "futuro": true
       },
       {
         "t": "22 09:00",
         "iso": "2026-12-22T15:00:00+00:00",
         "msl": 1016.3,
-        "limpia": 1013.9,
+        "limpia": 1013.8,
         "futuro": true
       },
       {
         "t": "22 10:00",
         "iso": "2026-12-22T16:00:00+00:00",
         "msl": 1016.1,
-        "limpia": 1013.9,
+        "limpia": 1013.8,
         "futuro": true
       },
       {
@@ -516,14 +509,14 @@
         "t": "22 15:00",
         "iso": "2026-12-22T21:00:00+00:00",
         "msl": 1008.5,
-        "limpia": 1011.7,
+        "limpia": 1011.8,
         "futuro": true
       },
       {
         "t": "22 16:00",
         "iso": "2026-12-22T22:00:00+00:00",
         "msl": 1008.2,
-        "limpia": 1011.9,
+        "limpia": 1012.0,
         "futuro": true
       },
       {
@@ -537,7 +530,7 @@
         "t": "22 18:00",
         "iso": "2026-12-23T00:00:00+00:00",
         "msl": 1010.1,
-        "limpia": 1013.1,
+        "limpia": 1013.2,
         "futuro": true
       },
       {
@@ -565,14 +558,14 @@
         "t": "22 22:00",
         "iso": "2026-12-23T04:00:00+00:00",
         "msl": 1013.1,
-        "limpia": 1011.9,
+        "limpia": 1012.0,
         "futuro": true
       },
       {
         "t": "22 23:00",
         "iso": "2026-12-23T05:00:00+00:00",
         "msl": 1013.6,
-        "limpia": 1012.0,
+        "limpia": 1012.1,
         "futuro": true
       },
       {
@@ -614,14 +607,14 @@
         "t": "23 05:00",
         "iso": "2026-12-23T11:00:00+00:00",
         "msl": 1013.6,
-        "limpia": 1013.1,
+        "limpia": 1013.0,
         "futuro": true
       },
       {
         "t": "23 06:00",
         "iso": "2026-12-23T12:00:00+00:00",
         "msl": 1014.1,
-        "limpia": 1013.1,
+        "limpia": 1013.0,
         "futuro": true
       },
       {
@@ -630,24 +623,25 @@
         "msl": 1015.0,
         "limpia": 1013.3,
         "futuro": true
+      },
+      {
+        "t": "23 08:00",
+        "iso": "2026-12-23T14:00:00+00:00",
+        "msl": 1016.0,
+        "limpia": 1013.7,
+        "futuro": true
       }
     ],
     "umbral_24h": 5.0,
-    "ciclo_diario": 6.2
+    "ciclo_diario": 6.3
   },
   "temperatura": {
-    "ahora": 11.7,
-    "sensacion": 11.5,
-    "humedad": 92,
+    "ahora": 12.2,
+    "sensacion": 12.1,
+    "humedad": 89,
     "maxima": 21.4,
     "minima": 10.0,
     "serie": [
-      {
-        "t": "08:00",
-        "fecha": "2026-12-21",
-        "temp": 10.6,
-        "sensacion": 10.1
-      },
       {
         "t": "09:00",
         "fecha": "2026-12-21",
@@ -791,6 +785,12 @@
         "fecha": "2026-12-22",
         "temp": 11.7,
         "sensacion": 10.7
+      },
+      {
+        "t": "09:00",
+        "fecha": "2026-12-22",
+        "temp": 12.8,
+        "sensacion": 12.2
       }
     ]
   },
@@ -801,7 +801,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 29.9,
+  "duracion_s": 22.2,
   "degradado": false,
   "muestreo": null,
   "performance": {
