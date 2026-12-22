@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-22T18:16:12+00:00",
-  "issued_local": "2026-12-22 12:16",
+  "issued_utc": "2026-12-22T18:31:13+00:00",
+  "issued_local": "2026-12-22 12:31",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -8,19 +8,19 @@
     "60": 0.02,
     "90": 0.02,
     "120": 0.02,
-    "180": 0.02
+    "180": 0.021
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 266.4,
-    "contraste": 5.7,
+    "bt_encima": 270.0,
+    "contraste": 3.3,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": 0.0,
-    "forma": "nubes",
+    "precip_observada": null,
+    "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
-    "estado": "Nublado"
+    "estado": "Despejado"
   },
   "motion_speed_kmh": 0.0,
   "motion_from": "sin movimiento definido",
@@ -36,14 +36,14 @@
   "celda": null,
   "nube_baja": {
     "frac": 1.0,
-    "contraste_k": 28.4,
+    "contraste_k": 24.0,
     "de_dia": true
   },
   "frio": {
     "frente": {
       "eta_utc": "2026-12-24T12:00:00+00:00",
       "eta_local": "jue 24 ~06:00",
-      "en_h": 41.7,
+      "en_h": 41.5,
       "modelos": "5 de 5",
       "margen_h": 6.0,
       "max_antes": 22,
@@ -88,7 +88,7 @@
     ]
   },
   "model_probs_1h": {
-    "ecmwf_ifs025": 0.05,
+    "ecmwf_ifs025": 0.09,
     "gfs_seamless": 0.0,
     "icon_seamless": 0.1,
     "gem_seamless": 0.0
@@ -109,28 +109,28 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1014.5,
-    "now_surface": 813.6,
+    "now_msl": 1011.8,
+    "now_surface": 813.1,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1796,
       "edad_min": 0.3,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2469,
-      "amplitud_diaria": 5.13,
+      "factor": 1.2445,
+      "amplitud_diaria": 5.12,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.0,
-    "change_3h": 0.4,
-    "change_6h": 0.4,
-    "change_24h": -4.0,
+    "change_1h": -0.4,
+    "change_3h": -0.1,
+    "change_6h": 0.6,
+    "change_24h": -4.2,
     "forecast_drop": 4.2,
     "forecast_drop_at": "Tue 22, 13:00",
-    "forecast_drop_in_h": 0.7,
+    "forecast_drop_in_h": 0.5,
     "level": "vigilancia",
     "trend": "estable",
     "series": [
@@ -636,9 +636,9 @@
     "ciclo_diario": 9.5
   },
   "temperatura": {
-    "ahora": 17.9,
-    "sensacion": 15.4,
-    "humedad": 61,
+    "ahora": 18.4,
+    "sensacion": 15.8,
+    "humedad": 58,
     "maxima": 20.8,
     "minima": 10.5,
     "serie": [
@@ -801,7 +801,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 34.4,
+  "duracion_s": 24.6,
   "degradado": false,
   "muestreo": null,
   "performance": {
