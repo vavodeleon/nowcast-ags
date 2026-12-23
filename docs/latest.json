@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-23T08:16:15+00:00",
-  "issued_local": "2026-12-23 02:16",
+  "issued_utc": "2026-12-23T08:31:13+00:00",
+  "issued_local": "2026-12-23 02:31",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 280.6,
-    "contraste": -0.5,
+    "bt_encima": 281.6,
+    "contraste": -1.2,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": 0.0,
+    "precip_observada": null,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,30 +35,30 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.017,
-    "contraste_k": 8.4,
+    "frac": 0.0,
+    "contraste_k": 0.0,
     "de_dia": false
   },
   "frio": {
     "frente": {
       "eta_utc": "2026-12-24T14:00:00+00:00",
       "eta_local": "jue 24 ~08:00",
-      "en_h": 29.7,
+      "en_h": 29.5,
       "modelos": "5 de 5",
       "margen_h": 5.5,
       "max_antes": 21,
       "max_despues": 17,
-      "racha_kmh": 39,
+      "racha_kmh": 40,
       "viento_de": "noreste",
       "enfria_700": 0.3
     },
     "helada": {
       "fecha": "2026-12-23",
       "tmin_mediana": 11.6,
-      "spread": 2.0,
+      "spread": 2.1,
       "tmin": 9.0,
       "p": 0.009,
-      "sigma": 2.52,
+      "sigma": 2.53,
       "umbral": 3.0,
       "calibrada": true,
       "noches": 36,
@@ -88,10 +88,10 @@
     ]
   },
   "model_probs_1h": {
-    "ecmwf_ifs025": 0.02,
+    "ecmwf_ifs025": 0.01,
     "gfs_seamless": 0.0,
-    "icon_seamless": 0.05,
-    "gem_seamless": 0.19
+    "icon_seamless": 0.03,
+    "gem_seamless": 0.13
   },
   "confidence": "baja",
   "calibration_n": 59971,
@@ -109,16 +109,16 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1013.9,
+    "now_msl": 1013.8,
     "now_surface": 811.8,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1799,
-      "edad_min": 0.9,
+      "edad_min": 0.8,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.249,
-      "amplitud_diaria": 5.33,
+      "factor": 1.2488,
+      "amplitud_diaria": 5.36,
       "ventanas": [
         "change_1h",
         "change_3h"
@@ -126,13 +126,13 @@
     },
     "change_1h": 0.2,
     "change_3h": 0.7,
-    "change_6h": 0.3,
-    "change_24h": -0.8,
+    "change_6h": 2.0,
+    "change_24h": -1.1,
     "forecast_drop": 2.2,
     "forecast_drop_at": "Wed 23, 14:00",
-    "forecast_drop_in_h": 11.7,
+    "forecast_drop_in_h": 11.5,
     "level": "tranquilo",
-    "trend": "estable",
+    "trend": "subiendo",
     "series": [
       {
         "t": "22 03:00",
@@ -637,7 +637,7 @@
   },
   "temperatura": {
     "ahora": 12.0,
-    "sensacion": 10.6,
+    "sensacion": 10.5,
     "humedad": 96,
     "maxima": 21.0,
     "minima": 11.4,
@@ -801,7 +801,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 27.1,
+  "duracion_s": 24.9,
   "degradado": false,
   "muestreo": null,
   "performance": {
