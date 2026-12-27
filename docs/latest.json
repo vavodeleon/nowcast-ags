@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-27T23:01:14+00:00",
-  "issued_local": "2026-12-27 17:01",
+  "issued_utc": "2026-12-27T23:16:12+00:00",
+  "issued_local": "2026-12-27 17:16",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,8 +12,8 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 289.9,
-    "contraste": -1.4,
+    "bt_encima": 288.8,
+    "contraste": -1.5,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
     "precip_observada": 0.0,
@@ -54,11 +54,11 @@
       "modelos": 5
     },
     "aeropuerto": {
-      "obs_utc": "2026-12-27T21:40:00+00:00",
-      "temp": 22.0,
-      "rocio": -3.0,
-      "viento_de": "norte",
-      "viento_kmh": 0
+      "obs_utc": "2026-12-27T22:46:00+00:00",
+      "temp": 21.0,
+      "rocio": -4.0,
+      "viento_de": "noreste",
+      "viento_kmh": 17
     }
   },
   "cape": 0.0,
@@ -103,23 +103,23 @@
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1799,
-      "edad_min": 0.5,
+      "edad_min": 0.4,
       "cadencia_s": 60,
       "horas": 30.0,
       "factor": 1.2482,
-      "amplitud_diaria": 7.11,
+      "amplitud_diaria": 7.18,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.1,
+    "change_1h": 0.0,
     "change_3h": -0.2,
     "change_6h": -0.7,
     "change_24h": 0.0,
     "forecast_drop": 7.3,
     "forecast_drop_at": "Tue 29, 00:00",
-    "forecast_drop_in_h": 31.0,
+    "forecast_drop_in_h": 30.7,
     "level": "alto",
     "trend": "estable",
     "series": [
@@ -625,9 +625,9 @@
     "ciclo_diario": 8.9
   },
   "temperatura": {
-    "ahora": 18.2,
-    "sensacion": 13.0,
-    "humedad": 15,
+    "ahora": 17.7,
+    "sensacion": 12.5,
+    "humedad": 16,
     "maxima": 19.6,
     "minima": 5.9,
     "serie": [
@@ -790,9 +790,15 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 40.6,
+  "duracion_s": 29.9,
   "degradado": false,
-  "muestreo": null,
+  "muestreo": {
+    "id": 109,
+    "pregunta": "¿Está lloviendo ahora mismo donde estás?",
+    "preguntado_utc": "2026-12-27T23:17:27.326462+00:00",
+    "vence_utc": "2026-12-27T23:47:27.326462+00:00",
+    "vence_local": "17:47"
+  },
   "performance": {
     "15": {
       "n": 2014,
