@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2026-12-30T11:46:13+00:00",
-  "issued_local": "2026-12-30 05:46",
+  "issued_utc": "2026-12-30T12:01:18+00:00",
+  "issued_local": "2026-12-30 06:01",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 273.5,
-    "contraste": 0.8,
+    "bt_encima": 273.4,
+    "contraste": 0.9,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": null,
+    "precip_observada": 0.0,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,7 +35,7 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.775,
+    "frac": 0.8,
     "contraste_k": 9.5,
     "de_dia": false
   },
@@ -43,7 +43,7 @@
     "frente": {
       "eta_utc": "2026-12-30T21:00:00+00:00",
       "eta_local": "mié 30 ~15:00",
-      "en_h": 9.2,
+      "en_h": 9.0,
       "modelos": "2 de 5",
       "margen_h": 1.0,
       "max_antes": 23,
@@ -65,10 +65,10 @@
       "modelos": 5
     },
     "aeropuerto": {
-      "obs_utc": "2026-12-30T11:00:00+00:00",
-      "temp": 4.0,
-      "rocio": 2.0,
-      "viento_de": "sureste",
+      "obs_utc": "2026-12-30T11:41:00+00:00",
+      "temp": 6.0,
+      "rocio": 4.0,
+      "viento_de": "suroeste",
       "viento_kmh": 4
     }
   },
@@ -110,37 +110,30 @@
   "motion_bearing": null,
   "pressure": {
     "now_msl": 1018.5,
-    "now_surface": 814.9,
+    "now_surface": 815.1,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1794,
-      "edad_min": 0.6,
+      "edad_min": 0.7,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2498,
+      "factor": 1.2495,
       "amplitud_diaria": 4.69,
       "ventanas": [
         "change_1h",
         "change_3h"
       ]
     },
-    "change_1h": 0.1,
-    "change_3h": -0.2,
+    "change_1h": 0.4,
+    "change_3h": -0.1,
     "change_6h": 0.4,
     "change_24h": -0.5,
-    "forecast_drop": 0.5,
-    "forecast_drop_at": "Wed 30, 06:00",
-    "forecast_drop_in_h": 0.2,
+    "forecast_drop": 0.2,
+    "forecast_drop_at": "Thu 31, 17:00",
+    "forecast_drop_in_h": 35.0,
     "level": "tranquilo",
     "trend": "estable",
     "series": [
-      {
-        "t": "29 06:00",
-        "iso": "2026-12-29T12:00:00+00:00",
-        "msl": 1018.8,
-        "limpia": 1016.8,
-        "futuro": false
-      },
       {
         "t": "29 07:00",
         "iso": "2026-12-29T13:00:00+00:00",
@@ -292,7 +285,7 @@
         "t": "30 04:00",
         "iso": "2026-12-30T10:00:00+00:00",
         "msl": 1016.9,
-        "limpia": 1016.2,
+        "limpia": 1016.3,
         "futuro": false
       },
       {
@@ -307,7 +300,7 @@
         "iso": "2026-12-30T12:00:00+00:00",
         "msl": 1018.3,
         "limpia": 1016.3,
-        "futuro": true
+        "futuro": false
       },
       {
         "t": "30 07:00",
@@ -460,7 +453,7 @@
         "t": "31 04:00",
         "iso": "2026-12-31T10:00:00+00:00",
         "msl": 1018.6,
-        "limpia": 1017.9,
+        "limpia": 1018.0,
         "futuro": true
       },
       {
@@ -628,7 +621,14 @@
         "t": "01 04:00",
         "iso": "2027-01-01T10:00:00+00:00",
         "msl": 1019.3,
-        "limpia": 1018.6,
+        "limpia": 1018.7,
+        "futuro": true
+      },
+      {
+        "t": "01 05:00",
+        "iso": "2027-01-01T11:00:00+00:00",
+        "msl": 1019.4,
+        "limpia": 1018.2,
         "futuro": true
       }
     ],
@@ -636,18 +636,12 @@
     "ciclo_diario": 7.9
   },
   "temperatura": {
-    "ahora": 6.9,
-    "sensacion": 5.5,
+    "ahora": 6.8,
+    "sensacion": 5.3,
     "humedad": 81,
     "maxima": 21.4,
     "minima": 5.9,
     "serie": [
-      {
-        "t": "05:00",
-        "fecha": "2026-12-30",
-        "temp": 7.3,
-        "sensacion": 5.7
-      },
       {
         "t": "06:00",
         "fecha": "2026-12-30",
@@ -791,6 +785,12 @@
         "fecha": "2026-12-31",
         "temp": 7.3,
         "sensacion": 3.8
+      },
+      {
+        "t": "06:00",
+        "fecha": "2026-12-31",
+        "temp": 6.5,
+        "sensacion": 3.0
       }
     ]
   },
@@ -801,7 +801,7 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 22.2,
+  "duracion_s": 35.0,
   "degradado": false,
   "muestreo": null,
   "performance": {
