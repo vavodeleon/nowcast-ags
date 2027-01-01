@@ -1,6 +1,6 @@
 {
-  "issued_utc": "2027-01-01T03:16:11+00:00",
-  "issued_local": "2026-12-31 21:16",
+  "issued_utc": "2027-01-01T03:31:15+00:00",
+  "issued_local": "2026-12-31 21:31",
   "probabilities": {
     "15": 0.02,
     "30": 0.02,
@@ -12,11 +12,11 @@
   },
   "raining_now": 0.0,
   "ahora": {
-    "bt_encima": 278.5,
+    "bt_encima": 278.3,
     "contraste": 1.1,
     "fraccion_fria": 0.0,
     "rayos_cerca": 0,
-    "precip_observada": 0.0,
+    "precip_observada": null,
     "forma": "despejado",
     "lloviendo": false,
     "corroborado_por": "",
@@ -35,8 +35,8 @@
   "cell_km": null,
   "celda": null,
   "nube_baja": {
-    "frac": 0.833,
-    "contraste_k": 10.1,
+    "frac": 0.85,
+    "contraste_k": 10.2,
     "de_dia": false
   },
   "frio": {
@@ -98,16 +98,16 @@
   ],
   "motion_bearing": null,
   "pressure": {
-    "now_msl": 1017.2,
-    "now_surface": 816.2,
+    "now_msl": 1017.6,
+    "now_surface": 816.3,
     "fuente": "sensor local",
     "sensor": {
       "muestras": 1778,
-      "edad_min": 0.5,
+      "edad_min": 0.4,
       "cadencia_s": 60,
       "horas": 30.0,
-      "factor": 1.2463,
-      "amplitud_diaria": 5.74,
+      "factor": 1.2465,
+      "amplitud_diaria": 5.73,
       "ventanas": [
         "change_1h",
         "change_3h"
@@ -115,13 +115,13 @@
     },
     "change_1h": -0.3,
     "change_3h": -0.4,
-    "change_6h": -0.5,
-    "change_24h": -0.6,
+    "change_6h": -1.5,
+    "change_24h": -1.2,
     "forecast_drop": 2.0,
     "forecast_drop_at": "Sat 02, 03:00",
-    "forecast_drop_in_h": 29.7,
+    "forecast_drop_in_h": 29.5,
     "level": "tranquilo",
-    "trend": "estable",
+    "trend": "bajando",
     "series": [
       {
         "t": "30 22:00",
@@ -625,9 +625,9 @@
     "ciclo_diario": 8.6
   },
   "temperatura": {
-    "ahora": 14.2,
-    "sensacion": 11.8,
-    "humedad": 38,
+    "ahora": 13.9,
+    "sensacion": 11.6,
+    "humedad": 39,
     "maxima": 21.7,
     "minima": 4.3,
     "serie": [
@@ -790,9 +790,15 @@
     "dist_km": null,
     "dist_min_hora_km": null
   },
-  "duracion_s": 32.3,
+  "duracion_s": 26.1,
   "degradado": false,
-  "muestreo": null,
+  "muestreo": {
+    "id": 118,
+    "pregunta": "¿Está lloviendo ahora mismo donde estás?",
+    "preguntado_utc": "2027-01-01T03:32:22.938419+00:00",
+    "vence_utc": "2027-01-01T04:02:22.938419+00:00",
+    "vence_local": "22:02"
+  },
   "performance": {
     "15": {
       "n": 2013,
